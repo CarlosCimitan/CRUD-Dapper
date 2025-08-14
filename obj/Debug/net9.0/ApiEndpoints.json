@@ -1,0 +1,76 @@
+[
+  {
+    "ContainingType": "CRUDDapper.Controllers.UsuarioController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/Usuario/DeleteUser",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUDDapper.Controllers.UsuarioController",
+    "Method": "GetAll",
+    "RelativePath": "api/Usuario/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUDDapper.Controllers.UsuarioController",
+    "Method": "GetById",
+    "RelativePath": "api/Usuario/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUDDapper.Controllers.UsuarioController",
+    "Method": "PostUser",
+    "RelativePath": "api/Usuario/PostUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CRUDDapper.DTOs.CriarUsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUDDapper.Controllers.UsuarioController",
+    "Method": "PutUser",
+    "RelativePath": "api/Usuario/PutUser",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CRUDDapper.DTOs.AtualizarUsuarioDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
